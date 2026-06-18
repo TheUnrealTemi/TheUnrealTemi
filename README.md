@@ -7,7 +7,7 @@
 - <b>C++</b>
   - [Student Management System in C++](https://github.com/TheUnrealTemi/Student-Record-Management-System-Using-Object-Oriented-Programming)
 - <b>SQL</b>
-  - [Seasonal Rental Trends: A SQL-Based Business Intelligence Report](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm](https://github.com/TheUnrealTemi/Seasonal-Rental-Trends-A-SQL-Based-Business-Intelligence-Report))
+  - [Seasonal Rental Trends: A SQL-Based Business Intelligence Report](https://github.com/TheUnrealTemi/Seasonal-Rental-Trends-A-SQL-Based-Business-Intelligence-Report)
 
 <h2>📄 Certifications</h2>
 
